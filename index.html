@@ -128,11 +128,6 @@
   .room-link:hover{text-decoration:underline;}
 
   /* ===== Founder ===== */
-  .founder{background:var(--cream-light);}
-  .founder-grid{display:grid; grid-template-columns:280px 1fr; gap:52px; align-items:center; margin-top:40px;}
-  @media (max-width:760px){ .founder-grid{grid-template-columns:1fr;} }
-  .founder-grid img{border-radius:var(--radius); box-shadow:var(--shadow);}
-  .founder-grid p{font-size:17px; color:rgba(12,54,68,.85); line-height:1.75; margin-bottom:22px;}
 
 
   /* ===== Substack ===== */
@@ -164,13 +159,7 @@
     </button>
     <div class="nav-right" id="nav-right">
       <div class="nav-links">
-        <details class="nav-item">
-          <summary>About <span class="chev"></span></summary>
-          <div class="nav-dropdown">
-            <a href="/about/">Vipul Kella</a>
-            <a href="#what-we-do">Health Nexus Partners</a>
-          </div>
-        </details>
+        <a href="#what-we-do">About</a>
         <details class="nav-item">
           <summary>Find Your Room <span class="chev"></span></summary>
           <div class="nav-dropdown">
@@ -318,19 +307,6 @@
   </div>
 </section>
 
-<section class="founder" id="founder">
-  <div class="wrap">
-    <div class="founder-grid">
-      <img src="assets/images/founder-portrait.jpg" alt="Vipul Kella, Founder of Health Nexus Partners">
-      <div>
-        <h2 class="section-title" style="margin-bottom:22px;">Meet the Founder</h2>
-        <p>Vipul Kella has spent nineteen years practicing emergency medicine while building a parallel career in health-tech investing and operating. He founded Health Nexus Partners to close the distance between clinical practice, capital, and company building. Three worlds that rarely talk to each other.</p>
-        <a href="https://www.linkedin.com/in/vipulkella/" class="btn btn-outline-dark" target="_blank" rel="noopener">Connect with Vipul &rarr;</a>
-      </div>
-    </div>
-  </div>
-</section>
-
 <section class="substack" id="insights">
   <div class="wrap">
     <h2>The Translation Nexus</h2>
@@ -351,6 +327,7 @@
       </div>
       <div class="footer-col">
         <h4>Explore</h4>
+        <a href="/about/">About Vipul</a>
         <a href="#what-we-do">What We Do</a>
         <a href="#who-its-for">Who It's For</a>
         <a href="#find-your-room">Find Your Room</a>
